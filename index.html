@@ -1,11 +1,14 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="google-site-verification" content="ktX2bMOwVhttWYT5HVor4KXZzPeoYWcfU5jsddH1KVY" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="google-site-verification" content="ktX2bMOwVhttWYT5HVor4KXZzPeoYWcfU5jsddH1KVY">
+
   <title>Abdihafit Abdi Muhumed | Educator</title>
 
-  <meta name="description" content="Official professional profile of Abdihafit Abdi Muhumed, a Mathematics and Physics teacher at Biyamathow Junior School in Wajir, Kenya.">
+  <meta name="description" content="Official professional portfolio of Abdihafit Abdi Muhumed, a Mathematics and Physics educator in Wajir County, Kenya.">
 
   <meta name="author" content="Abdihafit Abdi Muhumed">
 
@@ -44,10 +47,23 @@
       font-size: 17px;
     }
 
+    .profile-photo {
+      width: 155px;
+      height: 155px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid white;
+      margin-bottom: 18px;
+      background: #d9e8f5;
+    }
+
     nav {
       background: #173f5f;
       padding: 14px 10px;
       text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
     }
 
     nav a {
@@ -73,12 +89,18 @@
       padding: 28px;
       border-radius: 10px;
       box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+      scroll-margin-top: 75px;
     }
 
     h2 {
       color: #173f5f;
       margin-bottom: 15px;
       font-size: 23px;
+    }
+
+    h3 {
+      color: #245b7a;
+      margin: 15px 0 8px;
     }
 
     p {
@@ -105,6 +127,18 @@
       text-decoration: none;
     }
 
+    .education-item,
+    .experience-item {
+      border-left: 3px solid #d5a62e;
+      padding: 5px 0 5px 18px;
+      margin-bottom: 20px;
+    }
+
+    .date {
+      color: #617789;
+      font-size: 14px;
+    }
+
     footer {
       background: #102a43;
       color: white;
@@ -126,6 +160,11 @@
       section {
         padding: 21px;
       }
+
+      .profile-photo {
+        width: 130px;
+        height: 130px;
+      }
     }
   </style>
 </head>
@@ -133,16 +172,25 @@
 <body>
 
   <header>
+    <img
+      src="profile.webp"
+      alt="Portrait of Abdihafit Abdi Muhumed"
+      class="profile-photo"
+    >
+
     <h1>Abdihafit Abdi Muhumed</h1>
+
     <p>Educator | Mathematics and Physics</p>
     <p>Wajir County, Kenya</p>
   </header>
 
   <nav>
     <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
     <a href="#focus">Professional Focus</a>
-    <a href="#vision">My Vision</a>
-    <a href="#commitment">Commitment</a>
+    <a href="#skills">Skills</a>
+    <a href="#vision">Vision</a>
     <a href="#contact">Contact</a>
   </nav>
 
@@ -152,16 +200,16 @@
       <h2>About Me</h2>
 
       <p>
-        I am Abdihafit Abdi Muhumed, a Junior School Teacher
-        based at Biyamathow Junior School in Sabuli Sub-County,
-        Wajir County, Kenya.
+        I am Abdihafit Abdi Muhumed, a Mathematics and Physics
+        educator based at Biyamathow Junior School in Sabuli
+        Sub-County, Wajir County, Kenya.
       </p>
 
       <p>
         I hold a Bachelor of Education Science degree in
-        Mathematics and Physics. I began teaching at
-        Biyamathow Junior School on 2 May 2025, serving learners
-        through teaching, guidance and academic support.
+        Mathematics and Physics from Mount Kenya University.
+        I began my teaching career at Biyamathow Junior School
+        on 2 May 2025.
       </p>
 
       <p>
@@ -170,25 +218,132 @@
         who can confidently apply knowledge to real-life
         situations.
       </p>
+
+      <p>
+        I believe education is more than the transmission
+        of information. It is a powerful instrument for
+        developing critical thinkers, responsible citizens
+        and future innovators.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education Background</h2>
+
+      <div class="education-item">
+        <h3>Bachelor of Education Science</h3>
+        <p>Mount Kenya University</p>
+        <p>
+          Specialisation: Mathematics and Physics
+        </p>
+        <p>
+          Second Class Honours, Upper Division
+        </p>
+        <p class="date">Graduated: December 2024</p>
+      </div>
+
+      <div class="education-item">
+        <h3>Kenya Certificate of Secondary Education (KCSE)</h3>
+        <p>Wajir High School</p>
+        <p>Grade: B+</p>
+        <p class="date">Completed: 2020</p>
+      </div>
+
+      <div class="education-item">
+        <h3>Kenya Certificate of Primary Education (KCPE)</h3>
+        <p>Shibli Star Integrated Academy</p>
+        <p>Score: 356 marks</p>
+        <p>Top student in the school</p>
+        <p class="date">Completed: 2016</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Professional Experience</h2>
+
+      <div class="experience-item">
+        <h3>Junior School Teacher</h3>
+
+        <p><strong>Biyamathow Junior School</strong></p>
+
+        <p>
+          Sabuli Sub-County, Wajir County, Kenya
+        </p>
+
+        <p class="date">
+          Commenced: 2 May 2025
+        </p>
+
+        <p>
+          My responsibilities include:
+        </p>
+
+        <ul>
+          <li>
+            Teaching Mathematics and supporting effective
+            learning across the curriculum.
+          </li>
+
+          <li>
+            Planning and delivering learner-centred lessons.
+          </li>
+
+          <li>
+            Assessing learner progress and providing
+            constructive feedback.
+          </li>
+
+          <li>
+            Managing classrooms and promoting positive
+            learning environments.
+          </li>
+
+          <li>
+            Providing academic guidance, mentorship
+            and learner support.
+          </li>
+
+          <li>
+            Encouraging critical thinking, creativity
+            and practical problem-solving.
+          </li>
+        </ul>
+      </div>
     </section>
 
     <section id="focus">
       <h2>Professional Focus</h2>
 
       <p>
-        My professional focus is on making Mathematics and
-        Physics meaningful, accessible and engaging.
-        I believe these subjects should not be limited to
-        formulas, calculations and memorisation.
+        My professional focus is on making Mathematics
+        and Physics meaningful, accessible and engaging.
+        I believe these subjects should not be limited
+        to formulas, calculations and memorisation.
       </p>
 
       <p>
-        Through clear explanations, practical examples and
-        learner-centred approaches, I aim to help learners
-        understand concepts, develop confidence and appreciate
-        the relevance of scientific and mathematical knowledge
-        in everyday life.
+        Through clear explanations, practical examples
+        and learner-centred approaches, I aim to help
+        learners understand concepts, develop confidence
+        and appreciate the relevance of mathematical
+        and scientific knowledge in everyday life.
       </p>
+    </section>
+
+    <section id="skills">
+      <h2>Professional Skills and Competencies</h2>
+
+      <ul>
+        <li>Mathematics and Physics subject knowledge.</li>
+        <li>Lesson planning and curriculum implementation.</li>
+        <li>Classroom management.</li>
+        <li>Learner assessment and evaluation.</li>
+        <li>Communication and interpersonal skills.</li>
+        <li>Academic guidance and mentorship.</li>
+        <li>Critical thinking and problem-solving.</li>
+        <li>Practical and learner-centred teaching.</li>
+        <li>Educational technology and digital learning.</li>
+      </ul>
     </section>
 
     <section id="vision">
@@ -196,30 +351,31 @@
 
       <p>
         My vision is to transform the teaching and learning
-        of Mathematics and Physics into an engaging, inspiring
-        and intellectually rewarding experience. I am committed
-        to moving beyond memorisation by nurturing deep
-        conceptual understanding, analytical thinking,
-        creativity, innovation and practical problem-solving
-        skills.
+        of Mathematics and Physics into an engaging,
+        inspiring and intellectually rewarding experience.
+        I am committed to moving beyond memorisation by
+        nurturing deep conceptual understanding, analytical
+        thinking, creativity, innovation and practical
+        problem-solving skills.
       </p>
 
       <p>
         I believe every learner has the potential to excel
         when given the right guidance, encouragement and
-        learning opportunities. My goal is to simplify complex
-        concepts, connect classroom knowledge to real-life
-        experiences and create a learning environment where
-        curiosity is encouraged, questions are welcomed and
-        academic excellence becomes achievable.
+        learning opportunities. My goal is to simplify
+        complex concepts, connect classroom knowledge
+        to real-life experiences and create a learning
+        environment where curiosity is encouraged,
+        questions are welcomed and academic excellence
+        becomes achievable.
       </p>
 
       <p>
-        Ultimately, I aspire to develop confident, independent
-        and scientifically minded learners who can apply
-        mathematical and scientific knowledge to solve
-        real-world challenges and contribute meaningfully
-        to society.
+        Ultimately, I aspire to develop confident,
+        independent and scientifically minded learners
+        who can apply mathematical and scientific knowledge
+        to solve real-world challenges and contribute
+        meaningfully to society.
       </p>
     </section>
 
@@ -229,14 +385,14 @@
       <ul>
         <li>
           <strong>Understanding Before Memorisation:</strong>
-          Helping learners understand the principles behind
-          every concept.
+          Helping learners understand the principles
+          behind every concept.
         </li>
 
         <li>
           <strong>Learning Through Discovery:</strong>
-          Encouraging exploration, experimentation and
-          practical demonstrations.
+          Encouraging exploration, experimentation
+          and practical demonstrations.
         </li>
 
         <li>
@@ -247,8 +403,8 @@
 
         <li>
           <strong>Real-World Application:</strong>
-          Making Mathematics and Physics relevant to
-          everyday life.
+          Making Mathematics and Physics relevant
+          to everyday life.
         </li>
 
         <li>
@@ -264,16 +420,19 @@
 
       <div class="motto">
         "Teaching is not merely about delivering content;
-        it is about awakening curiosity, building understanding,
-        inspiring confidence and shaping minds capable of
-        transforming the future."
+        it is about awakening curiosity, building
+        understanding, inspiring confidence and shaping
+        minds capable of transforming the future."
       </div>
     </section>
 
     <section id="contact" class="contact">
       <h2>Contact Information</h2>
 
-      <p><strong>Name:</strong> Abdihafit Abdi Muhumed</p>
+      <p>
+        <strong>Name:</strong>
+        Abdihafit Abdi Muhumed
+      </p>
 
       <p>
         <strong>Profession:</strong>
@@ -305,8 +464,12 @@
       &copy; 2026 Abdihafit Abdi Muhumed.
       All rights reserved.
     </p>
-    <p>Committed to learning, excellence and transformation.</p>
+
+    <p>
+      Committed to learning, excellence and transformation.
+    </p>
   </footer>
 
 </body>
-</html>
+                                                     </html>
+    
